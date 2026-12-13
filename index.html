@@ -3,113 +3,174 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dead Link Rescue — Local Website Design for Spokane Trades &amp; Small Businesses</title>
-<meta name="description" content="Dead Link Rescue builds clean, mobile-friendly websites for Spokane trades and small businesses. See a free preview first. $300 flat for full setup and handover.">
+<title>Deadlink Rescue web repair for local trades — Spokane, WA</title>
+<meta name="description" content="Dead Link Rescue: local website design for Spokane trades and small businesses. Free mobile preview first, $300 flat setup. Call (509) 558-0966.">
+<meta name="theme-color" content="#0B0F17">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="hero-rescue.webp" type="image/webp">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#1b2430;--muted:#4c5968;--navy:#14293d;--navy2:#1e3a55;--orange:#e8702a;--orange-d:#c85a19;--bg:#f6f7f9;--card:#fff;--line:#e1e5ea;--gold:#fff4d6;--goldb:#f0b429}
+:root{--bg:#0B0F17;--bg2:#121a27;--panel:#151e2d;--line:#243247;--ink:#eef2f7;--muted:#a9b6c6;--or:#ff6a1a;--or2:#ff8a3d;--gold:#ffc24a;--light:#f4f1ec;--dark:#0B0F17}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
-a{color:#15508a}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:5}
-.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:12px}
-.brand{color:#fff;text-decoration:none;font-weight:800;font-size:1.15rem;letter-spacing:.2px}
-.brand span{color:var(--orange)}
-.nav nav a{color:#d9e2ec;text-decoration:none;margin-left:18px;font-size:.95rem}
-.nav nav a:hover{color:#fff}
-@media(max-width:640px){.nav nav a{display:none}}
-.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:64px 0 72px}
-.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:#ffb98a;margin:0 0 14px}
-h1{font-size:clamp(2rem,5.5vw,3.3rem);line-height:1.12;margin:0 0 18px;letter-spacing:-.5px}
-.hero p.lead{font-size:clamp(1.05rem,2.3vw,1.25rem);color:#dbe4ee;max-width:720px;margin:0 0 28px}
-.ctas{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-block;padding:14px 22px;border-radius:8px;font-weight:700;text-decoration:none;border:2px solid transparent;font-size:1rem;cursor:pointer;font-family:inherit}
-.btn-primary{background:var(--orange);color:#fff}
-.btn-primary:hover{background:var(--orange-d)}
-.btn-ghost{border-color:#9fb3c6;color:#fff;background:transparent}
-.btn-ghost:hover{border-color:#fff}
-.trades{margin-top:30px;color:#b9c7d6;font-size:.95rem}
-section{padding:64px 0}
-h2{font-size:clamp(1.6rem,3.6vw,2.2rem);margin:0 0 10px;letter-spacing:-.3px}
-.sub{color:var(--muted);max-width:680px;margin:0 0 34px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px;box-shadow:0 1px 2px rgba(16,24,40,.04);display:flex;flex-direction:column}
-.step{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;margin-bottom:14px}
-.card h3{margin:0 0 8px;font-size:1.2rem}
-.card p{margin:0 0 12px;color:var(--muted)}
-.price{font-weight:800;color:var(--navy);font-size:1.05rem;margin-top:auto}
-.special{margin-top:14px;background:var(--gold);border:2px solid var(--goldb);border-radius:8px;padding:10px 12px;color:#6b4a00;font-weight:600;font-size:.95rem}
-.special strong{display:block;font-size:1.05rem}
-.featured{border-color:var(--orange);border-width:2px}
-.why{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.why ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.why li{border-left:4px solid var(--orange);padding:6px 0 6px 16px}
-.why li strong{display:block;font-size:1.08rem;margin-bottom:4px}
-.why li span{color:var(--muted)}
-.contact{background:var(--navy);color:#fff}
-.contact .sub{color:#c3d0dd}
-.contact a{color:#ffb98a}
-.cgrid{display:grid;grid-template-columns:1fr 1.2fr;gap:32px}
-@media(max-width:760px){.cgrid{grid-template-columns:1fr}}
-.emailbox{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:18px}
-.emailbox a{font-size:1.15rem;font-weight:700;word-break:break-all}
-form{background:#fff;color:var(--ink);border-radius:12px;padding:24px}
-label{display:block;font-weight:600;font-size:.92rem;margin:12px 0 6px}
-input,textarea{width:100%;padding:12px;border:1px solid #c9d1da;border-radius:8px;font:inherit;font-size:1rem}
-textarea{min-height:120px;resize:vertical}
-form .btn{width:100%;margin-top:16px;border:0;background:var(--orange);color:#fff}
-form .btn:hover{background:var(--orange-d)}
-.hint{font-size:.85rem;color:var(--muted);margin:10px 0 0}
-#result{display:none;margin-top:14px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:14px;font-size:.92rem;white-space:pre-wrap;word-break:break-word}
-footer{background:#0d1b2a;color:#9fb0c0;text-align:center;padding:22px 0;font-size:.92rem}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.disp{font-family:"Barlow Condensed","Arial Narrow","Helvetica Neue",Impact,sans-serif;text-transform:uppercase;letter-spacing:.5px}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+/* top bar */
+.bar{position:sticky;top:0;z-index:50;background:rgba(11,15,23,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:12px;height:62px}
+.logo{font-size:1.55rem;font-weight:800;text-decoration:none;line-height:1;white-space:nowrap}
+.logo b{color:var(--or)}
+.badge{font-size:.72rem;font-weight:700;letter-spacing:.8px;text-transform:uppercase;border:1px solid var(--line);color:var(--gold);padding:4px 9px;border-radius:99px;white-space:nowrap}
+.sp{flex:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;text-decoration:none;border-radius:10px;border:2px solid transparent;padding:14px 24px;font-size:1.05rem;font-family:inherit;cursor:pointer;line-height:1.2;transition:transform .12s,box-shadow .12s,background .12s}
+.btn:active{transform:translateY(1px)}
+.btn-or{background:linear-gradient(180deg,var(--or2),var(--or));color:#140a02;box-shadow:0 8px 28px rgba(255,106,26,.38)}
+.btn-or:hover{box-shadow:0 10px 36px rgba(255,106,26,.6)}
+.btn-wh{background:#fff;color:#0B0F17}
+.btn-wh:hover{background:#e9eef5}
+.btn-sm{padding:9px 14px;font-size:.92rem;border-radius:8px}
+.btn-out{border-color:#fff;color:#fff;background:transparent}
+@media(max-width:700px){.badge{display:none}.bar .btn-sm.em{display:none}.logo{font-size:1.35rem}}
+/* hero */
+.hero{position:relative;overflow:hidden;min-height:640px;display:flex;align-items:center;background:var(--bg)}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% center}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,15,23,.97) 0%,rgba(11,15,23,.9) 34%,rgba(11,15,23,.45) 62%,rgba(11,15,23,.1) 100%),linear-gradient(0deg,var(--bg) 0%,rgba(11,15,23,0) 22%)}
+.hero .wrap{position:relative;z-index:2;padding-top:64px;padding-bottom:84px}
+.kick{display:inline-flex;gap:8px;align-items:center;color:var(--or2);font-weight:700;font-size:.82rem;letter-spacing:1.6px;text-transform:uppercase;margin:0 0 16px}
+.kick i{width:30px;height:3px;background:var(--or);display:inline-block}
+h1{font-size:clamp(3rem,9.2vw,6.4rem);line-height:.93;margin:0 0 22px;font-weight:800;max-width:820px}
+h1 em{font-style:normal;color:var(--or);text-shadow:0 0 34px rgba(255,106,26,.45)}
+.sub{font-size:clamp(1.05rem,2.3vw,1.3rem);color:#d5deea;max-width:600px;margin:0 0 30px}
+.sub strong{color:#fff}
+.ctas{display:flex;flex-wrap:wrap;gap:14px}
+.ctas .btn{font-size:1.15rem;padding:17px 28px}
+.note{color:var(--muted);font-size:.9rem;margin-top:18px}
+@media(max-width:760px){
+ .hero{min-height:0}
+ .hero img.bg{object-position:72% 20%}
+ .hero::after{background:linear-gradient(180deg,rgba(11,15,23,.72) 0%,rgba(11,15,23,.9) 55%,var(--bg) 100%)}
+ .hero .wrap{padding-top:44px;padding-bottom:48px}
+ .ctas .btn{width:100%}
+}
+/* offer strip */
+.strip{background:var(--or);color:#140a02;position:relative;z-index:3}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.strip div{padding:18px 18px;border-right:1px solid rgba(20,10,2,.22)}
+.strip div:last-child{border-right:0}
+.strip b{display:block;font-size:1.45rem;line-height:1.05;font-weight:800}
+.strip span{font-size:.9rem;font-weight:500;line-height:1.35;display:block;margin-top:4px}
+@media(max-width:900px){.strip .wrap{grid-template-columns:1fr 1fr;padding:0}.strip div{border-bottom:1px solid rgba(20,10,2,.22)}.strip div:nth-child(2){border-right:0}}
+@media(max-width:480px){.strip .wrap{grid-template-columns:1fr}.strip div{border-right:0}}
+/* sections */
+section{padding:84px 0}
+h2{font-size:clamp(2.2rem,5.5vw,3.6rem);line-height:1;margin:0 0 12px;font-weight:800}
+h2 em{font-style:normal;color:var(--or)}
+.lead{color:var(--muted);max-width:640px;margin:0 0 40px}
+.light{background:var(--light);color:#171b22}
+.light .lead{color:#4d5663}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px}
+.card{background:#fff;border:1px solid #ddd6cb;border-top:6px solid var(--dark);border-radius:14px;padding:28px;display:flex;flex-direction:column;box-shadow:0 12px 30px rgba(11,15,23,.08)}
+.card.hot{border-top-color:var(--or)}
+.num{font-size:3.6rem;line-height:.9;font-weight:800;color:var(--or);margin-bottom:8px}
+.card h3{font-size:1.65rem;line-height:1.05;margin:0 0 10px;font-weight:800}
+.card p{margin:0 0 16px;color:#4d5663}
+.pr{margin-top:auto;font-weight:800;font-size:1.1rem}
+.spot{margin-top:18px;background:linear-gradient(135deg,#1a1205,#2b1a06);color:#fff;border:2px solid var(--gold);border-radius:12px;padding:16px 16px 18px;position:relative;box-shadow:0 0 0 4px rgba(255,194,74,.18),0 10px 30px rgba(255,150,40,.3)}
+.spot small{display:inline-block;background:var(--gold);color:#241500;font-weight:800;letter-spacing:1px;text-transform:uppercase;font-size:.7rem;padding:3px 9px;border-radius:99px;margin-bottom:8px}
+.spot .big{font-size:2.9rem;line-height:.95;font-weight:800;color:var(--gold)}
+.spot .big span{font-size:1.4rem;color:#fff}
+.spot p{color:#f1dfba;margin:8px 0 0;font-size:.93rem}
+.why{background:var(--bg2)}
+.four{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.pt{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--or);border-radius:12px;padding:24px}
+.pt h3{font-size:1.5rem;margin:0 0 6px;line-height:1.05;font-weight:800}
+.pt p{margin:0;color:var(--muted);font-size:.98rem}
+.contact{background:radial-gradient(900px 400px at 85% 0%,rgba(255,106,26,.18),transparent 60%),var(--bg)}
+.cgrid{display:grid;grid-template-columns:1fr 1.1fr;gap:36px;align-items:start}
+@media(max-width:820px){.cgrid{grid-template-columns:1fr}}
+.cta-stack{display:flex;flex-direction:column;gap:14px;margin:6px 0 20px}
+.cta-stack .btn{font-size:1.2rem;padding:18px 24px}
+.local{color:var(--muted);font-size:.95rem}
+form{background:#fff;color:#171b22;border-radius:16px;padding:26px;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+form h3{margin:0 0 4px;font-size:1.8rem;font-weight:800;line-height:1}
+label{display:block;font-weight:600;font-size:.9rem;margin:14px 0 6px}
+input,textarea{width:100%;padding:13px;border:1.5px solid #c8cfd8;border-radius:9px;font:inherit;font-size:1rem;background:#fbfcfd;color:#171b22}
+input:focus,textarea:focus{outline:3px solid rgba(255,106,26,.35);border-color:var(--or)}
+textarea{min-height:110px;resize:vertical}
+form button{width:100%;margin-top:18px}
+.hint{font-size:.83rem;color:#5a6573;margin:10px 0 0}
+#result{display:none;margin-top:14px;background:#f2f4f7;border:1px solid #d5dbe3;border-radius:8px;padding:14px;font-size:.9rem;white-space:pre-wrap;word-break:break-word}
+footer{background:#06090e;color:#8190a3;text-align:center;padding:24px 20px;font-size:.92rem;border-top:1px solid var(--line)}
+/* mobile sticky call bar */
+.mbar{display:none}
+@media(max-width:700px){.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;gap:8px;padding:10px;background:rgba(11,15,23,.96);border-top:1px solid var(--line)}.mbar .btn{flex:1;padding:14px 10px}body{padding-bottom:70px}}
 </style>
 </head>
 <body>
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="#top">Dead Link <span>Rescue</span></a>
-    <nav><a href="#services">Services</a><a href="#why">Why Us</a><a href="#contact">Contact</a></nav>
+<header class="bar">
+  <div class="wrap">
+    <a class="logo disp" href="#top">Dead Link <b>Rescue</b></a>
+    <span class="badge">Spokane, WA</span>
+    <span class="sp"></span>
+    <a class="btn btn-or btn-sm" href="tel:5095580966">Call (509) 558-0966</a>
+    <a class="btn btn-wh btn-sm em" href="mailto:bourn79@gmail.com?subject=Dead%20Link%20Rescue%20-%20Website%20Inquiry">Email</a>
   </div>
 </header>
 
 <main id="top">
-<section class="hero">
+<section class="hero" style="padding:0">
+  <img class="bg" src="hero-rescue.webp" alt="A broken steel chain link snapping back together in a shower of orange welding sparks" width="1280" height="720" fetchpriority="high">
   <div class="wrap">
-    <p class="eyebrow">Local Website Design for Spokane Trades &amp; Small Businesses</p>
-    <h1>Deadlink Rescue web repair for local trades</h1>
-    <p class="lead">When a customer in Spokane searches for a mechanic, handyman, hauler, or small-engine shop on their phone and your site won't load, has a dead link, or doesn't exist, they call the next guy. Dead Link Rescue fixes that with a clean, mobile-friendly website that makes your phone ring.</p>
+    <p class="kick"><i></i>Spokane, WA · Local website design for trades</p>
+    <h1 class="disp">Deadlink Rescue web repair for local trades</h1>
+    <p class="sub"><strong>Dead link. Broken page. No website at all.</strong> Every one of those is a customer tapping the next guy's number. We rescue dead, broken, and missing business websites so Spokane mechanics, handymen, haulers, plumbers, landscapers, and small-engine shops stop losing calls.</p>
     <div class="ctas">
-      <a class="btn btn-primary" href="#contact">Request a Free Preview Site</a>
-      <a class="btn btn-ghost" href="mailto:bourn79@gmail.com?subject=Dead%20Link%20Rescue%20-%20Website%20Inquiry">Email Us Directly</a>
+      <a class="btn btn-or" href="tel:5095580966">Call (509) 558-0966</a>
+      <a class="btn btn-wh" href="mailto:bourn79@gmail.com?subject=Dead%20Link%20Rescue%20-%20Website%20Inquiry">Email bourn79@gmail.com</a>
     </div>
-    <p class="trades">Built for mechanics, handymen, haulers, plumbers, landscapers, small-engine shops, and other local trades. Run by Jason Berry in Spokane, WA.</p>
+    <p class="note">Prefer a free preview first? <a href="#contact" style="color:#fff;font-weight:600">Request a Free Preview Site</a></p>
   </div>
 </section>
 
-<section id="services">
+<div class="strip">
   <div class="wrap">
-    <h2>How It Works</h2>
-    <p class="sub">Simple, upfront, and no pressure. You see the work before you pay for anything.</p>
-    <div class="grid">
-      <div class="card featured">
-        <div class="step">1</div>
-        <h3>Free Mobile-Friendly Preview Site</h3>
-        <p>We build a working one-page preview for your business first, so you can see it on your phone before spending a dime.</p>
-        <div class="price">Free</div>
+    <div><b class="disp">Free Mobile Preview First</b><span>See it on your phone before you pay a dime</span></div>
+    <div><b class="disp">$300 Flat Setup</b><span>Full custom site, domain &amp; quote form connected</span></div>
+    <div><b class="disp">Holiday Special: $2.99/mo</b><span>Ongoing monthly updates (normally $25–$50/mo)</span></div>
+    <div><b class="disp">Local in Spokane, WA</b><span>Real neighbor, zero agency bloat</span></div>
+  </div>
+</div>
+
+<section id="services" class="light">
+  <div class="wrap">
+    <h2 class="disp">How we <em>rescue</em> your site</h2>
+    <p class="lead">Simple, upfront, no pressure. You see the work before you pay for anything.</p>
+    <div class="steps">
+      <div class="card hot">
+        <div class="num disp">01</div>
+        <h3 class="disp">Free Working Preview</h3>
+        <p>We build a fast, mobile-first preview site for your trade business first, so you can see it on your phone before spending a dime.</p>
+        <div class="pr">Free</div>
       </div>
       <div class="card">
-        <div class="step">2</div>
-        <h3>Full Site Setup &amp; Handover — $300 Flat</h3>
-        <p>Customized with your exact services, real contact info, tap-to-call buttons, a quote form, and your custom domain connected. No bloated agency retainers.</p>
-        <div class="price">$300 flat, one time</div>
+        <div class="num disp">02</div>
+        <h3 class="disp">Full Site Setup &amp; Handover — $300 Flat</h3>
+        <p>Customized with your exact services, real contact info, working tap-to-call buttons, a quote form, and your custom domain connected. No bloated agency retainers.</p>
+        <div class="pr">$300 flat, one time</div>
       </div>
       <div class="card">
-        <div class="step">3</div>
-        <h3>Optional Monthly Updates</h3>
-        <p>Want us to keep your hours, services, and info up to date? Ongoing updates are available for $25–$50/month. Cancel anytime.</p>
-        <div class="price">$25–$50/month</div>
-        <div class="special"><strong>Limited-Time Holiday Special: $2.99/month</strong>Get ongoing monthly website updates for just $2.99/month right now. A good deal for the holidays.</div>
+        <div class="num disp">03</div>
+        <h3 class="disp">Ongoing Monthly Updates — $25–$50/mo</h3>
+        <p>Optional. We keep your hours, services, and info up to date so your site never goes stale. Cancel anytime.</p>
+        <div class="pr">$25–$50/month</div>
+        <div class="spot">
+          <small>Limited-Time Holiday Special</small>
+          <div class="big disp">$2.99<span>/month</span></div>
+          <p>Ongoing monthly website updates for just $2.99/month right now. A good deal for the holidays.</p>
+        </div>
       </div>
     </div>
   </div>
@@ -117,48 +178,49 @@ footer{background:#0d1b2a;color:#9fb0c0;text-align:center;padding:22px 0;font-si
 
 <section id="why" class="why">
   <div class="wrap">
-    <h2>Why Dead Link Rescue</h2>
-    <p class="sub">Plain, practical stuff that helps a local business get more calls.</p>
-    <ul>
-      <li><strong>Built for phones first</strong><span>Most customers look you up on their phone. Your site is designed to look good and work well there.</span></li>
-      <li><strong>Working tap-to-call buttons</strong><span>One tap and the customer is calling you. No hunting for a number.</span></li>
-      <li><strong>Fast load times</strong><span>Lean pages with no heavy clutter, so your site loads quickly even on a weak signal.</span></li>
-      <li><strong>A local Spokane owner you can talk to</strong><span>You're dealing directly with Jason, right here in Spokane. Straight answers, no runaround.</span></li>
-    </ul>
+    <h2 class="disp">Why local trades choose <em>Dead Link Rescue</em></h2>
+    <p class="lead">Plain, practical stuff that helps a local business get more calls.</p>
+    <div class="four">
+      <div class="pt"><h3 class="disp">Built for phones first</h3><p>Most customers look you up on their phone. Your site is designed to look good and work well there.</p></div>
+      <div class="pt"><h3 class="disp">Working tap-to-call buttons</h3><p>One tap and the customer is calling you. No hunting for a number.</p></div>
+      <div class="pt"><h3 class="disp">Fast load times</h3><p>Lean pages with no heavy clutter, so your site loads quickly even on a weak signal.</p></div>
+      <div class="pt"><h3 class="disp">Local Spokane owner</h3><p>You deal directly with Jason, right here in Spokane. Straight answers, no runaround.</p></div>
+    </div>
   </div>
 </section>
 
 <section id="contact" class="contact">
-  <div class="wrap">
-    <h2>Request a Free Preview Site</h2>
-    <p class="sub">Tell us a little about your business and we'll get back to you about building your free preview.</p>
-    <div class="cgrid">
-      <div>
-        <div class="emailbox">
-          <p style="margin:0 0 6px;color:#c3d0dd">Email us directly:</p>
-          <a href="mailto:bourn79@gmail.com?subject=Dead%20Link%20Rescue%20-%20Website%20Inquiry">bourn79@gmail.com</a>
-        </div>
-        <p style="color:#c3d0dd;margin-top:18px">Dead Link Rescue · Spokane, WA<br>Serving local trades and small businesses.</p>
+  <div class="wrap cgrid">
+    <div>
+      <h2 class="disp">Stop losing calls. <em>Let's fix it.</em></h2>
+      <p class="lead" style="margin-bottom:24px">Call, email, or send the form. Ask for your free preview site and see it on your phone first.</p>
+      <div class="cta-stack">
+        <a class="btn btn-or" href="tel:5095580966">Call (509) 558-0966</a>
+        <a class="btn btn-wh" href="mailto:bourn79@gmail.com?subject=Dead%20Link%20Rescue%20-%20Website%20Inquiry">bourn79@gmail.com</a>
       </div>
-      <form id="inquiry" novalidate>
-        <label for="name">Your name</label>
-        <input id="name" name="name" type="text" autocomplete="name">
-        <label for="biz">Business name</label>
-        <input id="biz" name="biz" type="text" autocomplete="organization">
-        <label for="phone">Phone (optional)</label>
-        <input id="phone" name="phone" type="tel" autocomplete="tel">
-        <label for="msg">What do you need?</label>
-        <textarea id="msg" name="msg" placeholder="Example: My old website link is dead and I want a simple site people can find on their phones."></textarea>
-        <button class="btn" type="submit">Send Inquiry</button>
-        <p class="hint">This opens your email app with your message filled in, addressed to bourn79@gmail.com. Just hit send.</p>
-        <div id="result" role="status"></div>
-      </form>
+      <p class="local">Dead Link Rescue · Spokane, WA<br>Serving local trades and small businesses.</p>
     </div>
+    <form id="inquiry" novalidate>
+      <h3 class="disp">Request a Free Preview Site</h3>
+      <label for="name">Your name</label>
+      <input id="name" type="text" autocomplete="name">
+      <label for="biz">Business name</label>
+      <input id="biz" type="text" autocomplete="organization">
+      <label for="phone">Phone (optional)</label>
+      <input id="phone" type="tel" autocomplete="tel">
+      <label for="msg">What do you need?</label>
+      <textarea id="msg" placeholder="Example: My old website link is dead and I want a simple site people can find on their phones."></textarea>
+      <button class="btn btn-or" type="submit">Send Inquiry</button>
+      <p class="hint">This opens your email app with your message filled in, addressed to bourn79@gmail.com. Just hit send.</p>
+      <div id="result" role="status"></div>
+    </form>
   </div>
 </section>
 </main>
 
 <footer>© 2026 Dead Link Rescue · Spokane, WA · Built by Jason Berry</footer>
+
+<div class="mbar"><a class="btn btn-or" href="tel:5095580966">Call Now</a><a class="btn btn-wh" href="mailto:bourn79@gmail.com?subject=Dead%20Link%20Rescue%20-%20Website%20Inquiry">Email</a></div>
 
 <script>
 (function(){
