@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dead Link Rescue — Local Website Design for Spokane Trades &amp; Small Businesses</title>
+<meta name="description" content="Dead Link Rescue builds clean, mobile-friendly websites for Spokane trades and small businesses. See a free preview first. $300 flat for full setup and handover.">
+<style>
+:root{--ink:#1b2430;--muted:#4c5968;--navy:#14293d;--navy2:#1e3a55;--orange:#e8702a;--orange-d:#c85a19;--bg:#f6f7f9;--card:#fff;--line:#e1e5ea;--gold:#fff4d6;--goldb:#f0b429}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
+a{color:#15508a}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:5}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:12px}
+.brand{color:#fff;text-decoration:none;font-weight:800;font-size:1.15rem;letter-spacing:.2px}
+.brand span{color:var(--orange)}
+.nav nav a{color:#d9e2ec;text-decoration:none;margin-left:18px;font-size:.95rem}
+.nav nav a:hover{color:#fff}
+@media(max-width:640px){.nav nav a{display:none}}
+.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:64px 0 72px}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:#ffb98a;margin:0 0 14px}
+h1{font-size:clamp(2rem,5.5vw,3.3rem);line-height:1.12;margin:0 0 18px;letter-spacing:-.5px}
+.hero p.lead{font-size:clamp(1.05rem,2.3vw,1.25rem);color:#dbe4ee;max-width:720px;margin:0 0 28px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:14px 22px;border-radius:8px;font-weight:700;text-decoration:none;border:2px solid transparent;font-size:1rem;cursor:pointer;font-family:inherit}
+.btn-primary{background:var(--orange);color:#fff}
+.btn-primary:hover{background:var(--orange-d)}
+.btn-ghost{border-color:#9fb3c6;color:#fff;background:transparent}
+.btn-ghost:hover{border-color:#fff}
+.trades{margin-top:30px;color:#b9c7d6;font-size:.95rem}
+section{padding:64px 0}
+h2{font-size:clamp(1.6rem,3.6vw,2.2rem);margin:0 0 10px;letter-spacing:-.3px}
+.sub{color:var(--muted);max-width:680px;margin:0 0 34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px;box-shadow:0 1px 2px rgba(16,24,40,.04);display:flex;flex-direction:column}
+.step{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;margin-bottom:14px}
+.card h3{margin:0 0 8px;font-size:1.2rem}
+.card p{margin:0 0 12px;color:var(--muted)}
+.price{font-weight:800;color:var(--navy);font-size:1.05rem;margin-top:auto}
+.special{margin-top:14px;background:var(--gold);border:2px solid var(--goldb);border-radius:8px;padding:10px 12px;color:#6b4a00;font-weight:600;font-size:.95rem}
+.special strong{display:block;font-size:1.05rem}
+.featured{border-color:var(--orange);border-width:2px}
+.why{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.why ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.why li{border-left:4px solid var(--orange);padding:6px 0 6px 16px}
+.why li strong{display:block;font-size:1.08rem;margin-bottom:4px}
+.why li span{color:var(--muted)}
+.contact{background:var(--navy);color:#fff}
+.contact .sub{color:#c3d0dd}
+.contact a{color:#ffb98a}
+.cgrid{display:grid;grid-template-columns:1fr 1.2fr;gap:32px}
+@media(max-width:760px){.cgrid{grid-template-columns:1fr}}
+.emailbox{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:18px}
+.emailbox a{font-size:1.15rem;font-weight:700;word-break:break-all}
+form{background:#fff;color:var(--ink);border-radius:12px;padding:24px}
+label{display:block;font-weight:600;font-size:.92rem;margin:12px 0 6px}
+input,textarea{width:100%;padding:12px;border:1px solid #c9d1da;border-radius:8px;font:inherit;font-size:1rem}
+textarea{min-height:120px;resize:vertical}
+form .btn{width:100%;margin-top:16px;border:0;background:var(--orange);color:#fff}
+form .btn:hover{background:var(--orange-d)}
+.hint{font-size:.85rem;color:var(--muted);margin:10px 0 0}
+#result{display:none;margin-top:14px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:14px;font-size:.92rem;white-space:pre-wrap;word-break:break-word}
+footer{background:#0d1b2a;color:#9fb0c0;text-align:center;padding:22px 0;font-size:.92rem}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">Dead Link <span>Rescue</span></a>
+    <nav><a href="#services">Services</a><a href="#why">Why Us</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Local Website Design for Spokane Trades &amp; Small Businesses</p>
+    <h1>Your website is dead, broken, or missing. We bring it back to life.</h1>
+    <p class="lead">When a customer in Spokane searches for a mechanic, handyman, hauler, or small-engine shop on their phone and your site won't load, has a dead link, or doesn't exist, they call the next guy. Dead Link Rescue fixes that with a clean, mobile-friendly website that makes your phone ring.</p>
+    <div class="ctas">
+      <a class="btn btn-primary" href="#contact">Request a Free Preview Site</a>
+      <a class="btn btn-ghost" href="mailto:bourn79@gmail.com?subject=Dead%20Link%20Rescue%20-%20Website%20Inquiry">Email Us Directly</a>
+    </div>
+    <p class="trades">Built for mechanics, handymen, haulers, plumbers, landscapers, small-engine shops, and other local trades. Run by Jason Berry in Spokane, WA.</p>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2>How It Works</h2>
+    <p class="sub">Simple, upfront, and no pressure. You see the work before you pay for anything.</p>
+    <div class="grid">
+      <div class="card featured">
+        <div class="step">1</div>
+        <h3>Free Mobile-Friendly Preview Site</h3>
+        <p>We build a working one-page preview for your business first, so you can see it on your phone before spending a dime.</p>
+        <div class="price">Free</div>
+      </div>
+      <div class="card">
+        <div class="step">2</div>
+        <h3>Full Site Setup &amp; Handover — $300 Flat</h3>
+        <p>Customized with your exact services, real contact info, tap-to-call buttons, a quote form, and your custom domain connected. No bloated agency retainers.</p>
+        <div class="price">$300 flat, one time</div>
+      </div>
+      <div class="card">
+        <div class="step">3</div>
+        <h3>Optional Monthly Updates</h3>
+        <p>Want us to keep your hours, services, and info up to date? Ongoing updates are available for $25–$50/month. Cancel anytime.</p>
+        <div class="price">$25–$50/month</div>
+        <div class="special"><strong>Limited-Time Holiday Special: $2.99/month</strong>Get ongoing monthly website updates for just $2.99/month right now. A good deal for the holidays.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="why">
+  <div class="wrap">
+    <h2>Why Dead Link Rescue</h2>
+    <p class="sub">Plain, practical stuff that helps a local business get more calls.</p>
+    <ul>
+      <li><strong>Built for phones first</strong><span>Most customers look you up on their phone. Your site is designed to look good and work well there.</span></li>
+      <li><strong>Working tap-to-call buttons</strong><span>One tap and the customer is calling you. No hunting for a number.</span></li>
+      <li><strong>Fast load times</strong><span>Lean pages with no heavy clutter, so your site loads quickly even on a weak signal.</span></li>
+      <li><strong>A local Spokane owner you can talk to</strong><span>You're dealing directly with Jason, right here in Spokane. Straight answers, no runaround.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Request a Free Preview Site</h2>
+    <p class="sub">Tell us a little about your business and we'll get back to you about building your free preview.</p>
+    <div class="cgrid">
+      <div>
+        <div class="emailbox">
+          <p style="margin:0 0 6px;color:#c3d0dd">Email us directly:</p>
+          <a href="mailto:bourn79@gmail.com?subject=Dead%20Link%20Rescue%20-%20Website%20Inquiry">bourn79@gmail.com</a>
+        </div>
+        <p style="color:#c3d0dd;margin-top:18px">Dead Link Rescue · Spokane, WA<br>Serving local trades and small businesses.</p>
+      </div>
+      <form id="inquiry" novalidate>
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" autocomplete="name">
+        <label for="biz">Business name</label>
+        <input id="biz" name="biz" type="text" autocomplete="organization">
+        <label for="phone">Phone (optional)</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel">
+        <label for="msg">What do you need?</label>
+        <textarea id="msg" name="msg" placeholder="Example: My old website link is dead and I want a simple site people can find on their phones."></textarea>
+        <button class="btn" type="submit">Send Inquiry</button>
+        <p class="hint">This opens your email app with your message filled in, addressed to bourn79@gmail.com. Just hit send.</p>
+        <div id="result" role="status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 Dead Link Rescue · Spokane, WA · Built by Jason Berry</footer>
+
+<script>
+(function(){
+  var f=document.getElementById('inquiry'), r=document.getElementById('result');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('name').value.trim();
+    var biz=document.getElementById('biz').value.trim();
+    var phone=document.getElementById('phone').value.trim();
+    var msg=document.getElementById('msg').value.trim();
+    if(!name && !biz && !msg){ r.style.display='block'; r.textContent='Please enter your name, business name, or a short message first.'; return; }
+    var body='Name: '+name+'\nBusiness: '+biz+'\nPhone: '+phone+'\n\nMessage:\n'+msg;
+    var subject='Dead Link Rescue - Website Inquiry'+(biz?' from '+biz:'');
+    var href='mailto:bourn79@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+    r.style.display='block';
+    r.textContent='Your email app should open with this message ready to send to bourn79@gmail.com. If it did not open, copy the text below and email it to bourn79@gmail.com:\n\nSubject: '+subject+'\n'+body;
+    window.location.href=href;
+  });
+})();
+</script>
+</body>
+</html>
